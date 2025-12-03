@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>National Army Recruitment | Defend & Serve</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Montserrat:wght@300;400;500;700&family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Background Slider -->
+    <div class="background-slider">
+      <div
+        class="bg-slide"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1612039449168-c91c233832d5?q=80&w=2070&auto=format&fit=crop');
+        "
+      ></div>
+      <div
+        class="bg-slide"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070&auto=format&fit=crop');
+        "
+      ></div>
+      <div
+        class="bg-slide"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1595590424283-b8f17842773f?q=80&w=2070&auto=format&fit=crop');
+        "
+      ></div>
+      <div
+        class="bg-slide"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db48e?q=80&w=2070&auto=format&fit=crop');
+        "
+      ></div>
+      <div
+        class="bg-slide"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1599365852885-34984f475143?q=80&w=2070&auto=format&fit=crop');
+        "
+      ></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="logo"><i class="fas fa-shield-alt"></i> NATIONAL ARMY</div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">Mission</a></li>
+        <li><a href="#legacy">Legacy</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#portal" class="cta-link">Join Forces</a></li>
+      </ul>
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <section id="home" class="hero">
+      <div class="slider-container">
+        <div
+          class="slide active"
+          style="
+            background-image: linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0.3),
+                rgba(0, 0, 0, 0.7)
+              ),
+              url('https://images.unsplash.com/photo-1542259681-d4cd71a3f28e?q=80&w=2070&auto=format&fit=crop');
+          "
+        >
+          <div class="content">
+            <span class="subtitle">Elite Forces</span>
+            <h1>Protect Our Nation</h1>
+            <p>Join the ranks of the brave. Defend freedom with honor.</p>
+            <div class="btn-group">
+              <a href="#portal" class="btn-primary"
+                >Apply Now <i class="fas fa-arrow-right"></i
+              ></a>
+              <a href="#about" class="btn-secondary">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div
+          class="slide"
+          style="
+            background-image: linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0.3),
+                rgba(0, 0, 0, 0.7)
+              ),
+              url('https://images.unsplash.com/photo-1579912437766-79b7b255664d?q=80&w=2070&auto=format&fit=crop');
+          "
+        >
+          <div class="content">
+            <span class="subtitle">Unwavering Courage</span>
+            <h1>Honor & Strength</h1>
+            <p>Be part of a legacy that defines history.</p>
+            <div class="btn-group">
+              <a href="#legacy" class="btn-primary">Our History</a>
+            </div>
+          </div>
+        </div>
+        <div
+          class="slide"
+          style="
+            background-image: linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0.3),
+                rgba(0, 0, 0, 0.7)
+              ),
+              url('https://images.unsplash.com/photo-1625628867388-d652934149e9?q=80&w=2070&auto=format&fit=crop');
+          "
+        >
+          <div class="content">
+            <span class="subtitle">Future Warfare</span>
+            <h1>Advanced Technology</h1>
+            <p>Operate the world's most sophisticated defense systems.</p>
+            <div class="btn-group">
+              <a href="#technology" class="btn-primary">Explore Tech</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button class="arrow left-arrow" id="prevBtn">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <div class="slide-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+          </div>
+          <button class="arrow right-arrow" id="nextBtn">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Who We Are</span>
+          <h2 class="section-title">Our Mission</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="icon-box">
+              <i class="fas fa-globe-americas"></i>
+            </div>
+            <h3>Global Defense</h3>
+            <p>
+              Protecting interests at home and abroad with unwavering dedication
+              and strategic precision.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="icon-box">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Brotherhood</h3>
+            <p>
+              A bond like no other. We stand together, we fight together, we win
+              together.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="icon-box">
+              <i class="fas fa-medal"></i>
+            </div>
+            <h3>Excellence</h3>
+            <p>
+              Striving for perfection in every operation, training exercise, and
+              humanitarian mission.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legacy Section (New) -->
+    <section id="legacy" class="section legacy-section">
+      <div class="container">
+        <div class="legacy-content">
+          <div class="legacy-text">
+            <span class="section-subtitle">Our History</span>
+            <h2 class="section-title">A Legacy of Valor</h2>
+            <p>
+              Since our founding, the National Army has been the shield of the
+              republic. From the trenches of the past to the digital
+              battlefields of today, our spirit remains unbroken.
+            </p>
+            <ul class="legacy-list">
+              <li>
+                <i class="fas fa-check-circle"></i> Over 200 years of service
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Peacekeeping operations
+                globally
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Disaster relief and
+                humanitarian aid
+              </li>
+            </ul>
+          </div>
+          <div class="legacy-image">
+            <img
+              src="https://images.unsplash.com/photo-1580130732478-7f14d4255091?q=80&w=1974&auto=format&fit=crop"
+              alt="Soldiers in formation"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Section (New) -->
+    <section id="technology" class="section technology-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Innovation</span>
+          <h2 class="section-title">Modern Warfare</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="tech-grid">
+          <div
+            class="tech-item"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1584036533827-45bce166ad84?q=80&w=2070&auto=format&fit=crop');
+            "
+          >
+            <div class="tech-overlay">
+              <h3>Cyber Security</h3>
+            </div>
+          </div>
+          <div
+            class="tech-item"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1569012871812-f38ee64cd54c?q=80&w=2070&auto=format&fit=crop');
+            "
+          >
+            <div class="tech-overlay">
+              <h3>Aviation</h3>
+            </div>
+          </div>
+          <div
+            class="tech-item"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1599365852885-34984f475143?q=80&w=2070&auto=format&fit=crop');
+            "
+          >
+            <div class="tech-overlay">
+              <h3>Tactical Gear</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Application Portal -->
+    <section id="portal" class="section portal-section">
+      <div class="container">
+        <div class="portal-container">
+          <div class="portal-header">
+            <h2 class="section-title">Recruitment Portal</h2>
+            <p class="portal-subtitle">
+              Your journey to greatness begins here.
+            </p>
+          </div>
+
+          <div class="form-wrapper">
+            <form id="applicationForm">
+              <div class="form-section-title">Personal Information</div>
+              <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" required placeholder="Joker" />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="age">Age</label>
+                  <input
+                    type="number"
+                    id="age"
+                    min="18"
+                    max="35"
+                    required
+                    placeholder="18-35"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="gender">Gender</label>
+                  <select id="gender" required>
+                    <option value="">Select...</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    required
+                    placeholder="joker@example.com"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    required
+                    placeholder="(703) 290-9669"
+                  />
+                </div>
+              </div>
+
+              <div class="form-section-title">Service Details</div>
+              <div class="form-group">
+                <label for="position">Desired Position</label>
+                <select id="position" required>
+                  <option value="">Select a Role...</option>
+                  <option value="infantry">Infantry Soldier</option>
+                  <option value="medic">Combat Medic</option>
+                  <option value="engineer">Combat Engineer</option>
+                  <option value="intelligence">Intelligence Officer</option>
+                  <option value="pilot">Aviation Pilot</option>
+                  <option value="cyber">Cyber Security Specialist</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="resume">Upload Resume/ID (PDF/JPG)</label>
+                <div class="file-upload">
+                  <input
+                    type="file"
+                    id="resume"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                  />
+                  <div class="file-custom">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <span>Choose file or drag here</span>
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-submit">
+                <span>Submit Application</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <i class="fas fa-shield-alt"></i> NATIONAL ARMY
+            </div>
+            <p>Defending our nation with honor, courage, and commitment.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <a href="#home">Home</a>
+            <a href="#about">Mission</a>
+            <a href="#portal">Apply Now</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="footer-links">
+            <h4>Resources</h4>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Recruitment Centers</a>
+            <a href="#">FAQ</a>
+          </div>
+          <div class="footer-socials">
+            <h4>Connect</h4>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="copyright">
+            &copy; 2025 National Army Recruitment. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
